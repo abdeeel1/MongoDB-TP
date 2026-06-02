@@ -1,0 +1,20 @@
+[
+  {
+    "_id": { "$oid": "660d3c4d4f1a2c3b4e5f6c01" },
+    "id": 1,
+    "id_utilisateur": 1,
+    "id_produit": 1,
+    "quantite": 1,
+    "statut": "Expédiée",
+    "date": { "$date": "2026-06-01T10:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "660d3c4d4f1a2c3b4e5f6c02" },
+    "id": 2,
+    "id_utilisateur": 2,
+    "id_produit": 2,
+    "quantite": 2,
+    "statut": "En attente",
+    "date": { "$date": "2026-06-02T08:30:00Z" }
+  }
+]

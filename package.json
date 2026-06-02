@@ -1,0 +1,29 @@
+{
+  "name": "mongodb-tp",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/abdeeel1/MongoDB-TP#readme",
+  "bugs": {
+    "url": "https://github.com/abdeeel1/MongoDB-TP/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abdeeel1/MongoDB-TP.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongodb": "^7.2.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

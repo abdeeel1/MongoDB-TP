@@ -1,0 +1,18 @@
+[
+  {
+    "_id": { "$oid": "660d2b3c4f1a2c3b4e5f6b01" },
+    "id" : 1,
+    "nom": "najib",
+    "prenom": "abdessamad",
+    "email": "najib.abdessamad@gmail.com",
+    "mot_de_passe": "secret123"
+  },
+  {
+    "_id": { "$oid": "660d2b3c4f1a2c3b4e5f6b02" },
+    "id" : 2,
+    "nom": "morid",
+    "prenom": "aymane",
+    "email": "morid.aymane@gmail.com",
+    "mot_de_passe": "password123"
+  }
+]

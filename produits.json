@@ -1,0 +1,26 @@
+[
+  {
+    "_id": { "$oid": "660d1a2b4f1a2c3b4e5f6a01" },
+    "id" : 1,
+    "nom": "Clavier",
+    "prix": 90,
+    "description": "Clavier de jeu mécanique avec switches rouges et rétroéclairage personnalisable.",
+    "categorie": "Informatique"
+  },
+  {
+    "_id": { "$oid": "660d1a2b4f1a2c3b4e5f6a02" },
+    "id" : 2,
+    "nom": "Souris Sans Fil Performance",
+    "prix": 35,
+    "description": "Souris ergonomique sans fil avec capteur haute précision de 16000 DPI.",
+    "categorie": "Informatique"
+  },
+  {
+    "_id": { "$oid": "660d1a2b4f1a2c3b4e5f6a03" },
+    "id" : 3,
+    "nom": "Écran PC 27 Gaming",
+    "prix": 250,
+    "description": "Moniteur gaming incurvé 144Hz avec temps de réponse de 1ms.",
+    "categorie": "Electronique"
+  }
+]
